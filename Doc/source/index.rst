@@ -42,6 +42,7 @@ For ``fonttools``, you can use subcommands like:
 - ``cu2qu``: Convert a UFO font from cubic to quadratic curves
 - ``feaLib``: Add features from a feature file (.fea) into a OTF font
 - ``merge``: Merge multiple fonts into one
+- ``platefont``: Assemble a per code point plate font from identified sources
 - ``subset``: OpenType font subsetter and optimizer
 - ``ttx``: Convert OpenType fonts to XML and back
 - ``varLib``: Build a variable font from a designspace file and masters
@@ -63,6 +64,7 @@ The main library for font engineering is :py:mod:`fontTools.ttLib.ttFont`, which
 - :py:mod:`fontTools.feaLib`: Read and write AFDKO feature files
 - :py:mod:`fontTools.fontBuilder`: Construct TTF/OTF fonts from scratch
 - :py:mod:`fontTools.merge`: Tools for merging font files
+- :py:mod:`fontTools.platefont`: Per code point plate font assembly
 - :py:mod:`fontTools.subset`: OpenType font subsetting and optimization
 - :py:mod:`fontTools.svgLib.path`: Draw SVG paths onto glyphs
 - :py:mod:`fontTools.ttLib`: Read/write OpenType and TrueType fonts
@@ -105,6 +107,7 @@ fontTools is licensed under the `MIT license <https://github.com/fonttools/fontt
    misc/index
    mtiLib
    otlLib/index
+   platefont
    pens/index
    qu2cu/index
    subset/index
